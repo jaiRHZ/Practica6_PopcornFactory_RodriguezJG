@@ -5,4 +5,4 @@ data class Pelicula (
     var image: Int,
     var header: Int,
     var sinopsis: String,
-)
+    var seats: ArrayList<Cliente>)

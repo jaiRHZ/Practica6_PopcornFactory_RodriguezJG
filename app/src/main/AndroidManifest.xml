@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Practica6_213248">
         <activity
+            android:name=".ResumeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SeatSelection"
+            android:exported="false" />
+        <activity
             android:name=".MovieDetail"
             android:exported="false" />
         <activity
